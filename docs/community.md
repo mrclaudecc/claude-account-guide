@@ -4,6 +4,14 @@
 
 一封「帳號已恢復」的信回答了處分結果，卻還有三個實際問題：能登入嗎？能送出新對話嗎？原先付款的方案還在嗎？以下原帖分別記下了其中一段經過。除特別註明外，結果是發文者自述；「收到信」「成功發訊息」和「猜測原因」各自記錄。
 
+<a name="dec-01"></a>
+
+## 12 月 1 日追蹤｜退款有沒有到帳，得等作者回來說
+
+11 月 30 日，V2EX 有人發帖求助，說重新訂閱 iOS Pro 時遇到錯誤。隔天上午，作者先回報收到全額退款，又補充原 Claude 帳號仍能使用 Free。12 月 1 日另一位 Linux DO 用戶也碰到購買無法加到帳號的提示；截至作者當時最後一則回覆，他已取消並向 Apple 申請退款，尚在等待。兩筆記錄的處理進度不同，不能從前者推算後者何時收到錢。[V2EX 作者回覆](https://www.v2ex.com/t/1260935) · [Linux DO 當事人紀錄](https://linux.do/t/topic/3278477)
+
+當晚，Reddit 有 Google Play 用戶表示已扣款、身分驗證仍然卡住。NodeSeek 則有 Apple 訂閱用戶自述驗證後當日已開通，能核到的是官方 RSS 中的首帖。這些紀錄各自留下了交易、驗證與方案狀態。當日其他消息，包括 X 上的刪號個案，以及來源能見度，見本期專欄。[Reddit 原帖](https://www.reddit.com/r/claude/comments/1ya3dms/need_help_with_identity_verification/) · [NodeSeek 原帖](https://www.nodeseek.com/post-1098726-1) · [12 月 1 日專欄](daily-2026-12-01.md)
+
 ## 原本的 X 搜尋頁顯示什麼
 
 登入後讀取指定的 `claude` 熱門頁，同一頁可見 Claude 官方的外掛公告、作者描述自己採用的連線方案、宣傳「接近百分之百」的服務，以及帳號地區開放的說法。這個排序混合公告、個人經驗、廣告與銷售貼文。另用中文的「封号／封號／解封＋申诉」和英文的「my account＋suspended／reinstated／banned」縮小範圍，英文查詢也限定過原文語言。下列案例按可追溯原文及讀者能採取的下一步選取；動態搜尋、轉貼和主動發文都有選擇偏差，無法由此計算發生率。[原始 X 搜尋](https://x.com/search?q=claude&src=typed_query) · [當時搜尋中可見的 Claude 官方公告](https://x.com/claudeai/status/2124970294523945328)

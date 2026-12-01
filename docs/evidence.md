@@ -1,24 +1,30 @@
 # 教材對照與來源紀錄
 
-最近查核於 2026-12-01。[返回十一式](../README.md)
+查核窗口截至 2026-12-01 24:00（台北時間）。[返回十一式](../README.md)
 
-「苗頭可疑」和「官方列為停權原因」之間，需要能指向該結論的證據。以下記錄每一式取自哪個原始問題、公開文件能回答到哪裡，方便讀者在政策更新後重新核對。
+這份對照從原課程的四份 PDF 追溯每一招的出處。讀者可以先查頁碼看原作者怎麼說，再沿右欄連結查政策、產品機制與事件紀錄。[課程文字稿](course-text.md)
 
-## 教材怎麼讀
+## 十一式的紙本出處與修訂依據
 
-| 原教材與常見疑問 | 本版查核結果 | 可重查的來源 |
+頁碼由各 PDF 第一頁起算。「專欄」指《小报童11篇专栏正文》，「講義」指《学生讲义》，「檢查表」指《检查表》。以下頁碼指各招正文。專欄第 1 頁及講義第 1–2 頁另有全課目錄。
+
+| 原招與問題 | 專欄／講義／檢查表（頁） | 原教材觀點與本版採用依據 |
 | --- | --- | --- |
-| 01 金鐘罩：租支援地區的設備就能取得使用資格？ | 現行政策明列人的實際所在地與組織條件。遠端設備的位置只能說明設備在哪裡。 | [支援地區政策](https://www.anthropic.com/legal/supported-regions) |
-| 02 看破：「上千萬」是單日封號數？ | 透明度報告給的是半年總量。轉貼若省略期間，就改變了原數字的意思。 | [透明度報告](https://www.anthropic.com/transparency/system-trust-reporting) |
-| 03 讀心術：三種原因、三次警告，是固定程序？ | 說明頁列出可能原因與救濟途徑。列舉不能證明原因只有三種，也推不出「三振」門檻。 | [處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
-| 04 閉氣功：DNS、WebRTC 或時區異常，帳號就有危險？ | 檢測站解釋當下網路與裝置環境。其公開說明沒有驗證這些結果能預測哪個帳號會被停用。 | [水獺 FAQ](https://shuita.xyz/check) · [七個工具的用途](../README.md#form-04) · [判讀依據](#network-readings) |
-| 05 定身術：固定 IP、特定業者或「住宅」標籤能保號？ | 課程線路測值是特定網路、特定時間的結果。IP 定位供應商也說明誤差來源與代理出口限制。 | [MaxMind 定位說明](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) |
-| 06 三花聚頂：信箱、電話、信用卡是否都得同一國？ | 手機驗證和信用卡付款各有明文條件。查到的文件不足以支持三者必須同國，更不能由拒付推論停權。 | [手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [卡片被拒](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) |
-| 07 別走火入魔：高用量提示等於違規？ | 聊天用量、單一對話長度與 API 限流各有單獨的錯誤及處理方式。 | [方案用量與長度](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 錯誤碼](https://platform.claude.com/docs/en/api/errors) |
-| 08 過關斬將：驗證身分是否代表已經停權？ | 產品可能在部分情境要求驗證；只有看到處分通知時，才按該通知判斷申訴途徑。 | [身分驗證](https://support.claude.com/en/articles/14328960-identity-verification-on-claude) · [申訴說明](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
-| 09 洗髓經：清瀏覽器或換號能恢復帳號？ | 清除本機資料無法更改平台上的帳號處分。換機用官方匯出與登出；處分有爭議可從受影響帳號要求複查。 | [匯出資料](https://support.claude.com/en/articles/9450526-export-your-claude-data) · [申訴入口](https://claude.ai/restricted) |
-| 10 破迷陣：大量轉述是否代表多個獨立案例？ | 轉貼與聊天摘要可能都源自同一篇貼文。保留可讀的當事人原文、發布時間與產品名稱，再決定可採信的範圍。 | [Claude Code 團隊成員公開說明](https://x.com/trq212/status/2072079729331777817) · [使用者問題紀錄](https://github.com/anthropics/claude-code/issues/80918) |
-| 11 養氣功：註冊後要等十四天才能升級嗎？ | 原教材採用 Day 0–14 與每日訊息數。查到的官方條款、方案用量與帳務文件均未把它們列作升級或免停權的條件。 | [個人條款](https://www.anthropic.com/legal/consumer-terms) · [方案用量](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [帳務](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) |
+| 01 金鐘罩 · 租支援地區的電腦，能否取得使用資格？ | 2–3／2／1 | 保留註冊前核對服務地區與帳號持有人的提醒。依政策核對實際使用地點、組織條件。遠端主機的地址只能證明主機所在位置。[地區政策](https://www.anthropic.com/legal/supported-regions) |
+| 02 看破 · 「上千萬」是多長期間的數字？ | 3–4／2／7 | 講師把不同時期的社群消息整理成四段。官方透明度報告提供半年度總數。讀數時須保存期間、計數單位與分母；同一時期的申訴及撤銷總量，無法用來計算特定讀者獲復權的機率。[透明度報告](https://www.anthropic.com/transparency/system-trust-reporting) |
+| 03 讀心術 · 政策是否承諾三次警告？ | 4–6／2–3／7 | 沿用查原文、生效日期及適用對象的方法。官方頁列舉可能的停權原因和申訴途徑；其中沒有保證先警告幾次，也沒有承諾依「警告、限流、暫停、終止」逐級處理。[處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
+| 04 閉氣功 · DNS、WebRTC 和瀏覽器設定各能解釋什麼？ | 6–7／3／2 | 保留網路、瀏覽器、用戶端的排查順序。出口 IP、代查網域的 DNS 解析器、裝置時區描述不同環節。工具分數只反映該次檢測及其算法。[水獺工具說明](https://shuita.xyz/check) · [七個工具](../README.md#form-04) · [判讀依據](#network-readings) |
+| 05 定身術 · 換網路後，舊的「住宅」標籤或評分還適用嗎？ | 7–8／3／3 | 原課程測過單一台灣線路；可留存日期、網路類型與測量結果供排錯。供應商使用不同資料和刻度，原課程所提分數區間欠缺 Anthropic 將其用作登入門檻的證據。[MaxMind 定位精度](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) · [工具量表](#network-readings) |
+| 06 三花聚頂 · 收不到簡訊、刷卡失敗及申請退款，應找誰？ | 8–10／3–4／3–4 | 保留可持續使用的信箱和手機。電話類型、帳單地址、發卡國由各服務規則決定，拒付原因應依付款通知和銀行紀錄核對。原教材提到的單一卡商與價格僅反映當時經驗。退款按實際購買管道分流。[手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [購買與退款](incident.md#refund-channels) |
+| 07 別走火入魔 · 看到用量提示或 API 429，什麼時候能再用？ | 10–11／4／4 | 原教材提醒讀者留意入口及重設時間。個人方案依設定頁查用量；API 要讀錯誤正文及標頭，才能區分短時速率和組織每月支出上限。每日聊天條數不能代替這些訊息。[方案用量](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 限額](https://platform.claude.com/docs/en/api/rate-limits) · [429 判讀](incident.md#api-429) |
+| 08 過關斬將 · 身分驗證、警告和停權各如何處理？ | 11–12／4／5 | 保留在產品內啟動驗證、記錄通知和提交時間的做法。原教材列舉的升級、新購、更換卡片及環境變動，是課堂觀察。個案應依本人看到的提示，決定要完成驗證還是對處分提出複查。[身分驗證](https://support.claude.com/en/articles/14328960-identity-verification-on-claude) · [處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
+| 09 洗髓經 · 換機、停權、刪除帳號各要保留什麼？ | 12–14／4／6 | 保留換機先備份，再登出舊裝置的順序。有處分爭議時用受影響的原帳號申訴；清理本機無法更動平台處分。刪除帳號不可復原，應先決定是否需要匯出資料。[處分後可辦事項](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) · [永久刪除](https://support.claude.com/en/articles/9028421-delete-your-claude-account) |
+| 10 破迷陣 · 十次轉貼代表幾個獨立個案？ | 14–15／4–5／6–7 | 保留教材五問：原始來源、日期、樣本、條件及反例。第二式與本式重述的兩名學員是同一組故事；當事人貼文和引用它的十篇轉貼仍只有一個原始來源。[跨站案例及證據界線](community.md) |
+| 11 養氣功 · 註冊後應何時訂閱或使用 Claude Code？ | 15–16／5（第 6 頁另有摘要）／1–2（第 7 頁另有收尾自問） | 原課程安排十四天的學習日曆。查到的條款、用量與帳務文件沒有把第幾天付費或每天對話數列為條件。保留日期、錯誤原文及處理結果三欄作個人紀錄。[個人條款](https://www.anthropic.com/legal/consumer-terms) · [方案用量](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [帳務](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) |
+
+### 《Day 0–14 工作表》頁碼
+
+這份四頁工作表是第十一式的實作材料。第 1 頁概覽註冊日、第 1–3 天、第 4–7 天、第 8–14 天的原課程安排。第 2–3 頁按日記錄使用和異常；第 3–4 頁列出異常時的處置，第 4 頁供讀者復盤。若遇到驗證、限流或扣款問題，可在當天記下產品、通知原文和處理結果，再循第六至八式查證。政策條件有變時，依當時的官方頁面更新紀錄。[自查與事件紀錄](incident.md)
 
 ## 指定網站與跨站查證
 
@@ -45,7 +51,7 @@
 
 - **四份 PDF，共 33 頁。** 學生講義（6 頁）提供章節骨架；十一篇專欄（16 頁）提供案例說法；檢查表（7 頁）和 Day 0–14 工作表（4 頁）提供讀者要做的決策。當講義寫「經驗」而檢查表寫成「必須」，本版回頭查政策，只保留有出處的要求。
 - **圖卡與簡報。** 19 張 PNG 包含十一張章封、七張引入圖及一張母片。ZIP 內的十一張章封與外層相同。章封提供招式名稱；來源介紹圖將官方、社群與台灣單一線路實測區分，這個差異保留在表中。
-- **21 段課程錄音，合計約 66 分鐘。** 全部在本機以語音辨識轉成文字，按章與 PDF 對讀。辨識稿的英文產品名與中文同音字有誤差，因此沒有用作逐字引語。第七式有一段短檔是下課預告；第九式也有分段銜接，檔案數不代表案例數。招式名稱沿用在標題，情境及處理步驟重新撰寫。口述中的單次測試、帳號故事及工具品牌不構成獨立驗證。
+- **書面查核範圍。** 本輪逐章對照使用四份 PDF 及既有公開稿。原作者確認錄音與文件內容相同，因此以書面教材核對章節和頁碼。
 - **聊天備份。** 25 份聊天跨越 Claude 與其他主題，另有記憶及個人設定檔。與本題直接相關的討論集中在養號建議、台灣網路環境、社群貼文解讀及帳號驗證。相同建議在聊天、簡報和專欄重複，只算同一條線索。其他平台的規則、個人檔案與課程商業規劃均未作為 Claude 規則的證據。
 
 ## 怎麼提交勘誤

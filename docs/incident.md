@@ -20,6 +20,39 @@
 
 **示例（虛構）**　週二 15:20（UTC）網頁版仍可開啟舊聊天，送出新訊息時顯示用量已滿，預計 17:00 重設。17:05 可以正常送出。這份紀錄已足以歸為用量事件。若同一人之後收到帳號停用信，再為那次通知另開一筆紀錄。
 
+<a name="refund-channels"></a>
+
+## 有扣款、想退款或停止續訂
+
+先打開最近一張收據，確認付款由誰經手。改用另一台手機或登入網頁，不會改變原訂單的退款管道。
+
+| 收據來源 | 退款申請與查核方式 |
+| --- | --- |
+| Claude 網頁 | 以付款帳號登入，從帳號選單開啟 **Get help**，選 **Send us a message → Claude Refund Request**。依提示查退款資格及後續處理。[Claude 退款說明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) |
+| Apple App Store（iOS） | 用當時購買的 Apple 帳號登入，選擇 **Request a refund**、理由及 Claude 訂閱。Apple 審核並回覆。若也要停止續費，另在 Apple 訂閱管理中取消。[Apple 退款入口](https://reportaproblem.apple.com/) · [Claude 對 App Store 退款的說明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) |
+| Google Play（Android） | 聯絡 **Claude Support** 審查退款資格。訂閱已失效時，從 Google Play 收據找出 GPA 訂單號，或提供與 Google Play 綁定的電郵；這些資料只交給官方支援。若也要停止續費，另在 Google Play 管理原訂閱。[Claude 支援入口](https://support.claude.com/en/articles/9015913-how-to-get-support) · [Android 退款說明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) |
+
+<a name="api-429"></a>
+
+## API 回傳 429 時，先讀哪兩項資料？
+
+保留錯誤正文的 `message`、`error.details.error_code`（如有）和回應標頭 `retry-after`（如有）。即使同樣回傳 429 和 `rate_limit_error`，等待時間也可能從幾秒到下個月。下列判讀適用於直接使用 Claude API 的請求。[API 限額文件](https://platform.claude.com/docs/en/api/rate-limits)
+
+| API 回應 | 下一步 |
+| --- | --- |
+| 訊息提到每分鐘請求數、輸入或輸出 token 數，或請求量在短時間內增長過快 | 降低發送頻率、錯開大量工作。有 `retry-after` 時，至少等待標示的秒數再重試。[速率與流量限制](https://platform.claude.com/docs/en/api/rate-limits) |
+| 訊息明指組織已達 API 用量層級的**每月支出上限**；Messages API 的錯誤細碼為 `enforced_spend_limit_reached`，且沒有 `retry-after` | 請組織管理員到 Console 核對用量層級與每月上限。停止自動重試；等到次月 1 日 00:00 UTC（台北 08:00）額度重設，或由管理員依組織需要申請更高的層級。[支出上限說明](https://platform.claude.com/docs/en/api/rate-limits) |
+
+如果只有狀態碼或只有缺少標頭的截圖，先補齊錯誤正文。組織或工作區自行設定的預算上限還可能回傳 400；Claude Code 專用工作區超過其上限，亦可能回傳帶 `retry-after` 的 429。先核對訊息寫的是哪一種上限，再決定要找組織管理員或調整請求頻率。[組織與工作區預算設定](https://platform.claude.com/docs/en/api/rate-limits)
+
+<a name="account-options"></a>
+
+## 停權後要複查、匯出，還是刪除？
+
+- **希望恢復使用。** 登入收到處分的原帳號，開啟受限畫面的申訴表。若畫面指出一個組織遭暫停，在該組織項目選 **Request a review**。[個人與組織處分說明](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)
+- **希望保留現有資料。** 在受限畫面查可用的自助匯出選項。可匯出範圍會依處分類型而異；官方說明提醒部分資料可能受限。[停權後的匯出選項](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) · [匯出指引](https://support.claude.com/en/articles/9450526-export-your-claude-data)
+- **確定永久離開。** 官方說明指出，刪除後無法恢復帳號、對話、專案和其他已儲存資料。需要保留的資料先匯出；若目的是請求復權，應選上面的申訴入口。[永久刪除帳號](https://support.claude.com/en/articles/9028421-delete-your-claude-account)
+
 <a name="check-restored"></a>
 
 ## 收到復權信之後
@@ -31,15 +64,18 @@
 | 開啟原本受影響的產品，例如 Claude Code | 是否只有這個產品出錯。若通知提到組織，記下受影響的工作區。 |
 | 到原購買管道核對方案 | 目前是 Free 或付費方案、最近一張收據、是否有退款或待處理扣款。先釐清原訂閱，再決定是否重新付款。 |
 
-若其中一項仍異常，把該項結果接到原支援紀錄。Apple 經手的訂閱退款向 Apple 申請。[官方退款說明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) · [社群原始案例](community.md)
+若其中一項仍異常，把該項結果接到原支援紀錄。帳務問題可依收據確認負責處理的服務商。[退款管道](#refund-channels) · [社群原始案例](community.md)
 
 ## 申訴文字
 
 將方括號換成自己的事實，刪去不適用的句子。在官方表單指定欄位填寫帳號資料；文字欄毋須重複附上證件、信用卡號、登入連結、驗證碼或金鑰。[官方申訴表](https://claude.ai/restricted)
 
-> 您好，我想請團隊複查這個帳號的停用決定。  
-> 我在［日期、時間與時區］使用［產品與方案］時，看到「［通知原文］」。當時正在［簡述實際工作或觸發畫面的步驟］。  
-> 我想請求複查的具體理由是［說明你認為有誤或需要釐清的事實］。我已確認［與本案有關、且確實已完成的檢查］。  
+> 您好，我想請團隊複查這個帳號的停用決定。
+>
+> 我在［日期、時間與時區］使用［產品與方案］時，看到「［通知原文］」。當時正在［簡述實際工作或觸發畫面的步驟］。
+>
+> 我想請求複查的具體理由是［說明你認為有誤或需要釐清的事實］。我已確認［與本案有關、且確實已完成的檢查］。
+>
 > 若需要補充資料，請告知應透過哪個官方管道提交。謝謝。
 
 送出後，私下保留提交日期、案件編號（如有）與後續回覆。公開指南只記載可核對的流程，實際處理時間與結果以官方個案通知為準。
