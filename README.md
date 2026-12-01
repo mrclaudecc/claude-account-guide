@@ -16,6 +16,8 @@
 
 ### 第一式・金鐘罩｜先合規，再談技巧
 
+[![閱讀第一式・金鐘罩完整講稿](docs/assets/lessons/thumbnails/lesson-01.webp)](docs/lessons/lesson-01.md)
+
 出差時遠端連回台灣的電腦，該查哪個地區的使用資格？從這個情境認識支援地區、帳號歸屬，以及租設備和分享帳號的界線。
 
 [閱讀第一式・金鐘罩完整講稿](docs/lessons/lesson-01.md)
@@ -23,6 +25,8 @@
 <a name="form-02"></a>
 
 ### 第二式・看破｜看懂四波封號潮
+
+[![閱讀第二式・看破完整講稿](docs/assets/lessons/thumbnails/lesson-02.webp)](docs/lessons/lesson-02.md)
 
 「一夜封了上千萬個帳號」這個說法從哪裡來？把半年報告和課堂談到的四波社群消息放回時間軸，再用兩個結果相反的驗證案例練習判讀。
 
@@ -32,6 +36,8 @@
 
 ### 第三式・讀心術｜讀懂官方原文
 
+[![閱讀第三式・讀心術完整講稿](docs/assets/lessons/thumbnails/lesson-03.webp)](docs/lessons/lesson-03.md)
+
 收到一次警告，就一定還有兩次機會嗎？帶著這個問題讀支援地區、使用政策和消費者條款，找出文件裡寫明的處置與適用對象。
 
 [閱讀第三式・讀心術完整講稿](docs/lessons/lesson-03.md)
@@ -39,6 +45,8 @@
 <a name="form-04"></a>
 
 ### 第四式・閉氣功｜堵住三層洩漏
+
+[![閱讀第四式・閉氣功完整講稿](docs/assets/lessons/thumbnails/lesson-04.webp)](docs/lessons/lesson-04.md)
 
 同一台電腦，網頁查到的 IP、DNS 解析器和 WebRTC 位址各代表什麼？沿著瀏覽器、網路、客戶端三層讀取線索，再對照實際的連線故障。
 
@@ -48,6 +56,8 @@
 
 ### 第五式・定身術｜固定一個乾淨 IP
 
+[![閱讀第五式・定身術完整講稿](docs/assets/lessons/thumbnails/lesson-05.webp)](docs/lessons/lesson-05.md)
+
 同一條線路在三個網站得到不同分數，該相信哪個？本課用固定線路與住宅 IP 的案例，說明怎麼看測量條件，以及分數能回答哪些問題。
 
 [閱讀第五式・定身術完整講稿](docs/lessons/lesson-05.md)
@@ -55,6 +65,8 @@
 <a name="form-06"></a>
 
 ### 第六式・三花聚頂｜郵箱、手機、支付三個對齊
+
+[![閱讀第六式・三花聚頂完整講稿](docs/assets/lessons/thumbnails/lesson-06.webp)](docs/lessons/lesson-06.md)
 
 從收不到驗證簡訊，到刷卡後仍顯示 Free，沿著信箱、手機門號和原購買管道查找紀錄，分清該找銀行、手機商店還是 Claude 支援。
 
@@ -64,6 +76,8 @@
 
 ### 第七式・別走火入魔｜別碰限流紅線
 
+[![閱讀第七式・別走火入魔完整講稿](docs/assets/lessons/thumbnails/lesson-07.webp)](docs/lessons/lesson-07.md)
+
 網頁用量到了上限，換到 Claude Code 還能繼續嗎？用五小時與每週額度讀懂重設提示，再看訂閱、API 計費及第三方工具授權的差別。
 
 [閱讀第七式・別走火入魔完整講稿](docs/lessons/lesson-07.md)
@@ -71,6 +85,8 @@
 <a name="form-08"></a>
 
 ### 第八式・過關斬將｜KYC 一次過
+
+[![閱讀第八式・過關斬將完整講稿](docs/assets/lessons/thumbnails/lesson-08.webp)](docs/lessons/lesson-08.md)
 
 畫面跳出 Persona 身分驗證，和收到帳號停用通知，是兩種不同情況。從證件核對讀到申訴，練習把時間、畫面原文與複查理由寫清楚。
 
@@ -80,6 +96,8 @@
 
 ### 第九式・洗髓經｜換號前先清機
 
+[![閱讀第九式・洗髓經完整講稿](docs/assets/lessons/thumbnails/lesson-09.webp)](docs/lessons/lesson-09.md)
+
 換電腦前，哪些工作要先備份、哪些登入要撤銷？從 Mac 和 Windows 的本機紀錄，分清裝置上能處理的資料，以及需要向平台複查的帳號處分。
 
 [閱讀第九式・洗髓經完整講稿](docs/lessons/lesson-09.md)
@@ -88,6 +106,8 @@
 
 ### 第十式・破迷陣｜十組衝突別站隊
 
+[![閱讀第十式・破迷陣完整講稿](docs/assets/lessons/thumbnails/lesson-10.webp)](docs/lessons/lesson-10.md)
+
 兩張截圖得出相反結論，先比較它們的條件。把時區、瀏覽器、訂閱等十組爭論帶進五個問題，找出原始來源、時期、樣本、一致性與反例。
 
 [閱讀第十式・破迷陣完整講稿](docs/lessons/lesson-10.md)
@@ -95,6 +115,8 @@
 <a name="form-11"></a>
 
 ### 第十一式・養氣功｜Day 0–14 養號日曆
+
+[![閱讀第十一式・養氣功完整講稿](docs/assets/lessons/thumbnails/lesson-11.webp)](docs/lessons/lesson-11.md)
 
 把前十課放回一張日曆，從註冊日走到第十四天。用自己的使用需求、付款時間和異常紀錄做復盤，回頭回答「養滿十四天就安全了嗎？」
 
