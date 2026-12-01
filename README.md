@@ -1,12 +1,20 @@
 # Claude防封號11式
 
-Claude 顯示「已達用量上限」，重設時間到了就能再用；顯示「帳號已停用」，要走的則是申訴流程。兩種情況都可能讓你暫時無法工作，但只有看清畫面上的原文，才知道下一步該做什麼。
+Claude 顯示用量已滿，先看用盡的是五小時還是整週額度，以及那一欄的重設時間。畫面若寫著帳號已停用，則要從原帳號申請複查。從這一行字開始，就能決定下一步該等、該查帳單，還是該聯絡支援。
 
-這是寫給繁體中文使用者的獨立指南。十一式沿用原課程的招式名，涵蓋註冊、日常使用和帳號復原。每一式都指向可自行核對的來源。最近查核日期為 **2026-12-01**。使用資格與個案處分由 Anthropic 決定。
+這是一份寫給中文讀者的獨立指南，適用於 Anthropic 官方支援的國家和地區。十一式沿用原課程的章名，涵蓋註冊、日常使用與帳號復原。指南以繁體中文撰寫，十一章課文與每日專欄採用簡體中文。
 
 遇到「收到復權信，但不能傳訊息」或「扣款後仍是 Free」，可直接查[社群原帖與排查方式](docs/community.md)。
 
-想讀講師原本的完整講解，可查閱原課程的十一篇正文。[課程文字稿](docs/course-text.md)
+想從頭讀，可以從遠端工作、手機驗證和付款的實際情境入手。每章附官方出處，查證頁也列出原教材頁碼。[十一章課程專欄](docs/course-text.md) · [逐章核對教材](docs/evidence.md)
+
+<a name="daily"></a>
+
+## 每日專欄｜Claude 帳號觀察
+
+**[2026 年 12 月 1 日｜苹果收了钱，Claude 开通了吗？](docs/daily-2026-12-01.md)**　同一天，兩位 Apple 訂閱用戶一位仍在等退款，一位完成驗證後已能使用。另一位讀者回到前一天的帖子，補上退款到帳、帳號仍可使用 Free 的結局。本期也追蹤了 Mac 版 Office 外掛事件結案，以及新版 Claude Code 能辨認的支出上限錯誤。
+
+每期以台北時間一個完整日為範圍，標出官方公告、當事人後續與當天能查到的來源。
 
 ## 現在用不了，先找你的情況
 
@@ -71,13 +79,13 @@ Claude 顯示「已達用量上限」，重設時間到了就能再用；顯示�
 
 ## 第六式・三花聚頂｜逐項核對信箱、電話與付款
 
-信箱要能持續收信。新建帳號需使用支援地區、能收簡訊的電話號碼完成驗證。官方列明 VoIP、Google Voice 與市話皆不適用。若刷卡失敗，確認帳單地址與銀行留存資料相符，且帳單地址所在國與發卡國一致並受支援，再看是否已完成銀行要求的 3D Secure 驗證。若從手機商店訂閱，從原商店查看付款狀態。[手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [訂閱帳務說明](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
+信箱要能持續收信。新建帳號需使用支援地區、能收簡訊的電話號碼完成驗證。官方列明 VoIP、Google Voice 與市話皆不適用。若刷卡失敗，確認帳單地址與銀行留存資料相符，且帳單地址所在國與發卡國一致並受支援，再看是否已完成銀行要求的 3D Secure 驗證。若從手機商店訂閱，從原商店查看付款狀態。需要退款時，iOS 訂單由 Apple 審核，Google Play 訂閱可聯絡 Claude 支援查詢資格。[各管道的退款入口](docs/incident.md#refund-channels) [手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [訂閱帳務說明](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
 
 <a name="form-07"></a>
 
 ## 第七式・別走火入魔｜額度、對話長度與 API 要分開查
 
-使用 Claude 網頁或 App 時，看到重設時間就到「設定 → 用量」核對；只有一串對話過長時，整理已知條件與進度，帶到新對話繼續。開發者若收到 API 的 HTTP 429，應依回應的 `retry-after` 等候。接第三方工具時，先確認它使用的授權及計費途徑。官方列出 Console API 金鑰、支援的雲端及連結計費等方式，部分開啟用量點數的訂戶也可能獲准使用特定工具。不要把個人登入憑證交給他人代接。[用量與長度限制](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 限流](https://platform.claude.com/docs/en/api/rate-limits) · [訂閱與第三方工具](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
+使用 Claude 網頁或 App 時，看到重設時間就到「設定 → 用量」核對；只有一串對話過長時，整理已知條件與進度，帶到新對話繼續。開發者收到 API 的 HTTP 429，先讀錯誤正文。短時限流若附 `retry-after`，至少等待指定秒數；組織達到用量層級的月度支出上限，同樣可能收到 429，此時應查消息裡的恢復日期及組織限額。[429 判讀表](docs/incident.md#api-429) 接第三方工具時，先確認它使用的授權及計費途徑。官方列出 Console API 金鑰、支援的雲端及連結計費等方式，部分開啟用量點數的訂戶也可能獲准使用特定工具。不要把個人登入憑證交給他人代接。[用量與長度限制](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 限流](https://platform.claude.com/docs/en/api/rate-limits) · [訂閱與第三方工具](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
 <a name="form-08"></a>
 
@@ -89,7 +97,7 @@ Claude 顯示「已達用量上限」，重設時間到了就能再用；顯示�
 
 ## 第九式・洗髓經｜換機前保存資料，發現陌生登入就撤銷
 
-準備更換電腦時，先從網頁或桌面版的「設定 → 隱私」匯出個人資料，另行保存上傳過的原始檔。若懷疑共用電腦上還留著登入狀態，可從網頁版「設定 → 帳號」登出所有工作階段。用過 API 的人還要另行撤銷疑似外洩的金鑰。若帳號已停用，保留當下通知，從原帳號查看可用的匯出及申訴選項。[資料匯出範圍](https://support.claude.com/en/articles/9450526-export-your-claude-data) · [登出所有工作階段](https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions) · [帳號停用後的選項](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)
+準備更換電腦時，先從網頁或桌面版的「設定 → 隱私」匯出個人資料，另行保存上傳過的原始檔。若懷疑共用電腦上還留著登入狀態，可從網頁版「設定 → 帳號」登出所有工作階段。用過 API 的人還要另行撤銷疑似外洩的金鑰。若帳號已停用，保留當下通知，從原帳號查看可用的匯出及申訴選項。刪除帳號後無法復原。仍希望使用原帳號時，應選申訴。[停權後三個選項](docs/incident.md#account-options) [資料匯出範圍](https://support.claude.com/en/articles/9450526-export-your-claude-data) · [登出所有工作階段](https://support.claude.com/en/articles/10310342-how-do-i-log-out-of-all-active-sessions) · [帳號停用後的選項](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)
 
 <a name="form-10"></a>
 
@@ -109,4 +117,4 @@ Claude 顯示「已達用量上限」，重設時間到了就能再用；顯示�
 
 ## 授權
 
-本指南、查證整理、自查表與課程文字稿的原創文字採用 **CC BY 4.0**。分享或改作時，請標示作品名稱與作者 mrclaudecc，附上原始頁面及授權連結，並註明是否改過。外部引用與第三方商標的權利由各自的權利人保有。[授權全文](LICENSE) · [繁體中文授權摘要](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)
+本指南、每日專欄、查證整理、自查表與課程文字稿的原創文字採用 **CC BY 4.0**。分享或改作時，請標示作品名稱與作者 mrclaudecc，附上原始頁面及授權連結，並註明是否改過。外部引用與第三方商標的權利由各自的權利人保有。[授權全文](LICENSE) · [繁體中文授權摘要](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)
