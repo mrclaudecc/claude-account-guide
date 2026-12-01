@@ -1,5 +1,7 @@
 # Claude 保号 11 式 · 账号使用专栏
 
+[English](../en/docs/course-text.md) · **简体中文** · [繁體中文](../zh-TW/docs/course-text.md)
+
 文／台湾克劳德先生（mrclaudecc）
 
 本页为案例专栏。[阅读十一式正式录课讲稿](../README.md#lessons)

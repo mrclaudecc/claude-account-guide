@@ -1,5 +1,7 @@
 # 第七式・别走火入魔｜别碰限流红线
 
+[English](../../en/docs/lessons/lesson-07.md) · **简体中文** · [繁體中文](../../zh-TW/docs/lessons/lesson-07.md)
+
 台湾克劳德先生讲述 · 《Claude 保号 11 式》正式文稿，第 16–17 页。
 
 网页用量到了上限，换到 Claude Code 还能继续吗？用五小时与每周额度读懂重置提示，再看订阅、API 计费及第三方工具授权的差别。
