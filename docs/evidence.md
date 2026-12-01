@@ -4,6 +4,8 @@
 
 這份對照從原課程的四份 PDF 追溯每一招的出處。讀者可以先查頁碼看原作者怎麼說，再沿右欄連結查政策、產品機制與事件紀錄。[課程文字稿](course-text.md)
 
+正式課程採《Claude 保號 11 式》26 頁錄課文稿，各式頁首註明該 PDF 的實際頁碼。下表的頁碼對應其他配套教材。[十一式正式講稿](../README.md#lessons)
+
 ## 十一式的紙本出處與修訂依據
 
 頁碼由各 PDF 第一頁起算。「專欄」指《小报童11篇专栏正文》，「講義」指《学生讲义》，「檢查表」指《检查表》。以下頁碼指各招正文。專欄第 1 頁及講義第 1–2 頁另有全課目錄。
@@ -13,7 +15,7 @@
 | 01 金鐘罩 · 租支援地區的電腦，能否取得使用資格？ | 2–3／2／1 | 保留註冊前核對服務地區與帳號持有人的提醒。依政策核對實際使用地點、組織條件。遠端主機的地址只能證明主機所在位置。[地區政策](https://www.anthropic.com/legal/supported-regions) |
 | 02 看破 · 「上千萬」是多長期間的數字？ | 3–4／2／7 | 講師把不同時期的社群消息整理成四段。官方透明度報告提供半年度總數。讀數時須保存期間、計數單位與分母；同一時期的申訴及撤銷總量，無法用來計算特定讀者獲復權的機率。[透明度報告](https://www.anthropic.com/transparency/system-trust-reporting) |
 | 03 讀心術 · 政策是否承諾三次警告？ | 4–6／2–3／7 | 沿用查原文、生效日期及適用對象的方法。官方頁列舉可能的停權原因和申訴途徑；其中沒有保證先警告幾次，也沒有承諾依「警告、限流、暫停、終止」逐級處理。[處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
-| 04 閉氣功 · DNS、WebRTC 和瀏覽器設定各能解釋什麼？ | 6–7／3／2 | 保留網路、瀏覽器、用戶端的排查順序。出口 IP、代查網域的 DNS 解析器、裝置時區描述不同環節。工具分數只反映該次檢測及其算法。[水獺工具說明](https://shuita.xyz/check) · [七個工具](../README.md#form-04) · [判讀依據](#network-readings) |
+| 04 閉氣功 · DNS、WebRTC 和瀏覽器設定各能解釋什麼？ | 6–7／3／2 | 保留網路、瀏覽器、用戶端的排查順序。出口 IP、代查網域的 DNS 解析器、裝置時區描述不同環節。工具分數只反映該次檢測及其算法。[水獺工具說明](https://shuita.xyz/check) · [七個工具](lessons/lesson-04.md#network-tools) · [判讀依據](#network-readings) |
 | 05 定身術 · 換網路後，舊的「住宅」標籤或評分還適用嗎？ | 7–8／3／3 | 原課程測過單一台灣線路；可留存日期、網路類型與測量結果供排錯。供應商使用不同資料和刻度，原課程所提分數區間欠缺 Anthropic 將其用作登入門檻的證據。[MaxMind 定位精度](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) · [工具量表](#network-readings) |
 | 06 三花聚頂 · 收不到簡訊、刷卡失敗及申請退款，應找誰？ | 8–10／3–4／3–4 | 保留可持續使用的信箱和手機。電話類型、帳單地址、發卡國由各服務規則決定，拒付原因應依付款通知和銀行紀錄核對。原教材提到的單一卡商與價格僅反映當時經驗。退款按實際購買管道分流。[手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [購買與退款](incident.md#refund-channels) |
 | 07 別走火入魔 · 看到用量提示或 API 429，什麼時候能再用？ | 10–11／4／4 | 原教材提醒讀者留意入口及重設時間。個人方案依設定頁查用量；API 要讀錯誤正文及標頭，才能區分短時速率和組織每月支出上限。每日聊天條數不能代替這些訊息。[方案用量](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 限額](https://platform.claude.com/docs/en/api/rate-limits) · [429 判讀](incident.md#api-429) |
@@ -53,7 +55,7 @@
 
 ## IP 檢測結果的判讀依據
 
-2026-12-01 核對七個工具的公開頁面與說明。這裡記錄各站能回答的問題，未採集讀者裝置的 IP 或測值。[返回第四式工具對照表](../README.md#form-04)
+2026-12-01 核對七個工具的公開頁面與說明。這裡記錄各站能回答的問題，未採集讀者裝置的 IP 或測值。[返回第四式工具對照表](lessons/lesson-04.md#network-tools)
 
 - **兩站都給 80 分，意義可能相反。** Net.Coffee 的高分代表站方給予較高信任，Scamalytics 的高分代表它估計詐欺風險較高。後者可能參考相關網段的紀錄。共用公開 IPv4 的訂戶也可能有多位，僅憑這個位址無法辨認是哪位訂戶做過哪件事。[Net.Coffee](https://ip.net.coffee/claude/) · [Scamalytics 計分方式](https://www.scamalytics.com/products/) · [RFC 6269 第 12 節](https://www.rfc-editor.org/rfc/rfc6269.html#section-12)
 - **網頁出口與 DNS 解析器顯示不同城市。** IP 定位是對網路位址的估算。網站收到網頁請求時看到連線出口，DNSLeakTest 另行發出查詢，用來辨認處理該查詢的解析器。兩個欄位可以對應不同網路。要判斷有沒有偏離預期，先確認該裝置原本應使用的 DNS 服務。[IPinfo 定位說明](https://support.ipinfo.io/hc/en-us/articles/30792505100050-What-is-IP-Geolocation) · [DNSLeakTest 測試原理](https://dnsleaktest.com/what-is-the-difference.html)
