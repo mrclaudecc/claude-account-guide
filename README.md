@@ -1,154 +1,154 @@
-# Claude防封號11式
+# Claude防封号11式
 
-![台灣克勞德先生的 Claude 防封號 11 式橫幅，涵蓋註冊準備、日常排查與帳號復原](docs/assets/claude-account-guide-banner.png)
+![台湾克劳德先生的 Claude 防封号 11 式横幅，涵盖注册准备、日常排查与账号恢复](docs/assets/claude-account-guide-banner.png)
 
-台灣克勞德先生的十一堂課，從「人在外地，遠端連回台灣的電腦，算在哪裡使用？」談起，接著讀政策、查連線、看帳單，最後練習處理驗證與停用通知。每式約 5–10 分鐘，可依序閱讀，也可從眼前遇到的問題開始。
+台湾克劳德先生的十一堂课，从「人在外地，远程连回台湾的电脑，算在哪里使用？」谈起，接着读政策、查连接、看账单，最后练习处理验证与停用通知。每式约 5–10 分钟，可依序阅读，也可从眼前遇到的问题开始。
 
-本課程依《Claude 保號 11 式》繁體中文正式錄課文稿編排。每頁收錄講稿、案例及延伸查證。講者談到的工具分數、個案與十四天安排屬課堂經驗，政策及帳號處置請對照各課所附文件。
+本课程根据《Claude 保号 11 式》正式录课文稿整理为简体中文版。每页收录讲稿、案例及延伸查证。讲师谈到的工具分数、个案与十四天安排属课堂经验，政策及账号处置请对照各课所附文档。
 
-[遇到問題，按畫面提示找解法](#troubleshooting) · [每日專欄](#daily) · [簡體中文案例專欄](docs/course-text.md) · [教材查證](docs/evidence.md)
+[遇到问题，按画面提示找解法](#troubleshooting) · [每日专栏](#daily) · [案例专栏](docs/course-text.md) · [教材查证](docs/evidence.md)
 
 <a name="lessons"></a>
 
-## 十一式課程
+## 十一式课程
 
 <a name="form-01"></a>
 
-### 第一式・金鐘罩｜先合規，再談技巧
+### 第一式・金钟罩｜先合规，再谈技巧
 
-[![閱讀第一式・金鐘罩完整講稿](docs/assets/lessons/thumbnails/lesson-01.webp)](docs/lessons/lesson-01.md)
+[![阅读第一式・金钟罩完整讲稿](docs/assets/lessons/thumbnails/lesson-01.webp)](docs/lessons/lesson-01.md)
 
-出差時遠端連回台灣的電腦，該查哪個地區的使用資格？從這個情境認識支援地區、帳號歸屬，以及租設備和分享帳號的界線。
+出差时远程连回台湾的电脑，该查哪个地区的使用资格？从这个情境认识支持地区、账号归属，以及租设备和分享账号的界线。
 
-[閱讀第一式・金鐘罩完整講稿](docs/lessons/lesson-01.md)
+[阅读第一式・金钟罩完整讲稿](docs/lessons/lesson-01.md)
 
 <a name="form-02"></a>
 
-### 第二式・看破｜看懂四波封號潮
+### 第二式・看破｜看懂四波封号潮
 
-[![閱讀第二式・看破完整講稿](docs/assets/lessons/thumbnails/lesson-02.webp)](docs/lessons/lesson-02.md)
+[![阅读第二式・看破完整讲稿](docs/assets/lessons/thumbnails/lesson-02.webp)](docs/lessons/lesson-02.md)
 
-「一夜封了上千萬個帳號」這個說法從哪裡來？把半年報告和課堂談到的四波社群消息放回時間軸，再用兩個結果相反的驗證案例練習判讀。
+「一夜封了上千万个账号」这个说法从哪里来？把半年报告和课堂谈到的四波社区消息放回时间轴，再用两个结果相反的验证案例练习判读。
 
-[閱讀第二式・看破完整講稿](docs/lessons/lesson-02.md)
+[阅读第二式・看破完整讲稿](docs/lessons/lesson-02.md)
 
 <a name="form-03"></a>
 
-### 第三式・讀心術｜讀懂官方原文
+### 第三式・读心术｜读懂官方原文
 
-[![閱讀第三式・讀心術完整講稿](docs/assets/lessons/thumbnails/lesson-03.webp)](docs/lessons/lesson-03.md)
+[![阅读第三式・读心术完整讲稿](docs/assets/lessons/thumbnails/lesson-03.webp)](docs/lessons/lesson-03.md)
 
-收到一次警告，就一定還有兩次機會嗎？帶著這個問題讀支援地區、使用政策和消費者條款，找出文件裡寫明的處置與適用對象。
+收到一次警告，就一定还有两次机会吗？带着这个问题读支持地区、使用政策和消费者条款，找出文档里写明的处置与适用对象。
 
-[閱讀第三式・讀心術完整講稿](docs/lessons/lesson-03.md)
+[阅读第三式・读心术完整讲稿](docs/lessons/lesson-03.md)
 
 <a name="form-04"></a>
 
-### 第四式・閉氣功｜堵住三層洩漏
+### 第四式・闭气功｜堵住三层泄漏
 
-[![閱讀第四式・閉氣功完整講稿](docs/assets/lessons/thumbnails/lesson-04.webp)](docs/lessons/lesson-04.md)
+[![阅读第四式・闭气功完整讲稿](docs/assets/lessons/thumbnails/lesson-04.webp)](docs/lessons/lesson-04.md)
 
-同一台電腦，網頁查到的 IP、DNS 解析器和 WebRTC 位址各代表什麼？沿著瀏覽器、網路、客戶端三層讀取線索，再對照實際的連線故障。
+同一台电脑，网页查到的 IP、DNS 解析器和 WebRTC 地址各代表什么？沿着浏览器、网络、客户端三层读取线索，再对照实际的连接故障。
 
-[閱讀第四式・閉氣功完整講稿](docs/lessons/lesson-04.md)
+[阅读第四式・闭气功完整讲稿](docs/lessons/lesson-04.md)
 
 <a name="form-05"></a>
 
-### 第五式・定身術｜固定一個乾淨 IP
+### 第五式・定身术｜固定一个干净 IP
 
-[![閱讀第五式・定身術完整講稿](docs/assets/lessons/thumbnails/lesson-05.webp)](docs/lessons/lesson-05.md)
+[![阅读第五式・定身术完整讲稿](docs/assets/lessons/thumbnails/lesson-05.webp)](docs/lessons/lesson-05.md)
 
-同一條線路在三個網站得到不同分數，該相信哪個？本課用固定線路與住宅 IP 的案例，說明怎麼看測量條件，以及分數能回答哪些問題。
+同一条线路在三个网站得到不同分数，该相信哪个？本课用固定线路与住宅 IP 的案例，说明怎么看测量条件，以及分数能回答哪些问题。
 
-[閱讀第五式・定身術完整講稿](docs/lessons/lesson-05.md)
+[阅读第五式・定身术完整讲稿](docs/lessons/lesson-05.md)
 
 <a name="form-06"></a>
 
-### 第六式・三花聚頂｜郵箱、手機、支付三個對齊
+### 第六式・三花聚顶｜邮箱、手机、支付三个对齐
 
-[![閱讀第六式・三花聚頂完整講稿](docs/assets/lessons/thumbnails/lesson-06.webp)](docs/lessons/lesson-06.md)
+[![阅读第六式・三花聚顶完整讲稿](docs/assets/lessons/thumbnails/lesson-06.webp)](docs/lessons/lesson-06.md)
 
-從收不到驗證簡訊，到刷卡後仍顯示 Free，沿著信箱、手機門號和原購買管道查找紀錄，分清該找銀行、手機商店還是 Claude 支援。
+从收不到验证短信，到刷卡后仍显示 Free，沿着邮箱、手机号码和原购买渠道查找记录，分清该找银行、手机商店还是 Claude 支持。
 
-[閱讀第六式・三花聚頂完整講稿](docs/lessons/lesson-06.md)
+[阅读第六式・三花聚顶完整讲稿](docs/lessons/lesson-06.md)
 
 <a name="form-07"></a>
 
-### 第七式・別走火入魔｜別碰限流紅線
+### 第七式・别走火入魔｜别碰限流红线
 
-[![閱讀第七式・別走火入魔完整講稿](docs/assets/lessons/thumbnails/lesson-07.webp)](docs/lessons/lesson-07.md)
+[![阅读第七式・别走火入魔完整讲稿](docs/assets/lessons/thumbnails/lesson-07.webp)](docs/lessons/lesson-07.md)
 
-網頁用量到了上限，換到 Claude Code 還能繼續嗎？用五小時與每週額度讀懂重設提示，再看訂閱、API 計費及第三方工具授權的差別。
+网页用量到了上限，换到 Claude Code 还能继续吗？用五小时与每周额度读懂重置提示，再看订阅、API 计费及第三方工具授权的差别。
 
-[閱讀第七式・別走火入魔完整講稿](docs/lessons/lesson-07.md)
+[阅读第七式・别走火入魔完整讲稿](docs/lessons/lesson-07.md)
 
 <a name="form-08"></a>
 
-### 第八式・過關斬將｜KYC 一次過
+### 第八式・过关斩将｜KYC 一次过
 
-[![閱讀第八式・過關斬將完整講稿](docs/assets/lessons/thumbnails/lesson-08.webp)](docs/lessons/lesson-08.md)
+[![阅读第八式・过关斩将完整讲稿](docs/assets/lessons/thumbnails/lesson-08.webp)](docs/lessons/lesson-08.md)
 
-畫面跳出 Persona 身分驗證，和收到帳號停用通知，是兩種不同情況。從證件核對讀到申訴，練習把時間、畫面原文與複查理由寫清楚。
+画面跳出 Persona 身份验证，和收到账号停用通知，是两种不同情况。从证件核对读到申诉，练习把时间、画面原文与复核理由写清楚。
 
-[閱讀第八式・過關斬將完整講稿](docs/lessons/lesson-08.md)
+[阅读第八式・过关斩将完整讲稿](docs/lessons/lesson-08.md)
 
 <a name="form-09"></a>
 
-### 第九式・洗髓經｜換號前先清機
+### 第九式・洗髓经｜换号前先清机
 
-[![閱讀第九式・洗髓經完整講稿](docs/assets/lessons/thumbnails/lesson-09.webp)](docs/lessons/lesson-09.md)
+[![阅读第九式・洗髓经完整讲稿](docs/assets/lessons/thumbnails/lesson-09.webp)](docs/lessons/lesson-09.md)
 
-換電腦前，哪些工作要先備份、哪些登入要撤銷？從 Mac 和 Windows 的本機紀錄，分清裝置上能處理的資料，以及需要向平台複查的帳號處分。
+换电脑前，哪些工作要先备份、哪些登录要撤销？从 Mac 和 Windows 的本机记录，分清设备上能处理的数据，以及需要向平台复核的账号处分。
 
-[閱讀第九式・洗髓經完整講稿](docs/lessons/lesson-09.md)
+[阅读第九式・洗髓经完整讲稿](docs/lessons/lesson-09.md)
 
 <a name="form-10"></a>
 
-### 第十式・破迷陣｜十組衝突別站隊
+### 第十式・破迷阵｜十组冲突别站队
 
-[![閱讀第十式・破迷陣完整講稿](docs/assets/lessons/thumbnails/lesson-10.webp)](docs/lessons/lesson-10.md)
+[![阅读第十式・破迷阵完整讲稿](docs/assets/lessons/thumbnails/lesson-10.webp)](docs/lessons/lesson-10.md)
 
-兩張截圖得出相反結論，先比較它們的條件。把時區、瀏覽器、訂閱等十組爭論帶進五個問題，找出原始來源、時期、樣本、一致性與反例。
+两张截屏得出相反结论，先比较它们的条件。把时区、浏览器、订阅等十组争论带进五个问题，找出原始来源、时期、样本、一致性与反例。
 
-[閱讀第十式・破迷陣完整講稿](docs/lessons/lesson-10.md)
+[阅读第十式・破迷阵完整讲稿](docs/lessons/lesson-10.md)
 
 <a name="form-11"></a>
 
-### 第十一式・養氣功｜Day 0–14 養號日曆
+### 第十一式・养气功｜Day 0–14 养号日历
 
-[![閱讀第十一式・養氣功完整講稿](docs/assets/lessons/thumbnails/lesson-11.webp)](docs/lessons/lesson-11.md)
+[![阅读第十一式・养气功完整讲稿](docs/assets/lessons/thumbnails/lesson-11.webp)](docs/lessons/lesson-11.md)
 
-把前十課放回一張日曆，從註冊日走到第十四天。用自己的使用需求、付款時間和異常紀錄做復盤，回頭回答「養滿十四天就安全了嗎？」
+把前十课放回一张日历，从注册日走到第十四天。用自己的使用需求、付款时间和异常记录做复盘，回头回答「养满十四天就安全了吗？」
 
-[閱讀第十一式・養氣功完整講稿](docs/lessons/lesson-11.md)
+[阅读第十一式・养气功完整讲稿](docs/lessons/lesson-11.md)
 
 <a name="daily"></a>
 
-## 每日專欄｜Claude 帳號觀察
+## 每日专栏｜Claude 账号观察
 
-**[2026 年 12 月 1 日｜苹果收了钱，Claude 开通了吗？](docs/daily-2026-12-01.md)**　同一天，兩位 Apple 訂閱用戶一位仍在等退款，一位完成驗證後已能使用。另一位讀者回到前一天的帖子，補上退款到帳、帳號仍可使用 Free 的結局。本期也追蹤了 Mac 版 Office 外掛事件結案，以及新版 Claude Code 能辨認的支出上限錯誤。
+**[2026 年 12 月 1 日｜苹果收了钱，Claude 开通了吗？](docs/daily-2026-12-01.md)**　同一天，两位 Apple 订阅用户一位仍在等退款，一位完成验证后已能使用。另一位读者回到前一天的帖子，补上退款到账、账号仍可使用 Free 的结局。本期也追踪了 Mac 版 Office 插件事件结案，以及新版 Claude Code 能辨认的支出上限错误。
 
-每期以台北時間一個完整日為範圍，標出官方公告、當事人後續與當天能查到的來源。
+每期以台北时间一个完整日为范围，标出官方公告、当事人后续与当天能查到的来源。
 
 <a name="troubleshooting"></a>
 
-## 現在用不了，先找你的情況
+## 现在用不了，先找你的情况
 
-| 你看到什麼 | 先做什麼 |
+| 你看到什么 | 先做什么 |
 | --- | --- |
-| 只有一個問題被拒答，仍能開啟其他對話 | 核對使用政策與請求內容，見[第三式](docs/lessons/lesson-03.md#references)。 |
-| 訊息有額度重設時間，或提示這串對話太長 | 打開「設定 → 用量」，或把工作摘要帶到新對話，見[第七式](docs/lessons/lesson-07.md#references)。 |
-| 新裝置收不到登入信、連結打不開 | 檢查原信箱、垃圾郵件與服務狀態，見[第五式](docs/lessons/lesson-05.md#references)。 |
-| 同一時間手機能開 Claude，公司電腦或遠端主機卻連不上 | 在出問題的裝置上核對出口與 DNS，見[第四式的工具對照表](docs/lessons/lesson-04.md#network-tools)。 |
-| 卡片遭拒、續訂失敗或帳號變回免費版 | 確認原購買管道、帳單與銀行驗證，見[第六式](docs/lessons/lesson-06.md#references)。 |
-| 收到復權信後仍不能聊天，或只有 Claude Code 無法使用 | 分別確認網頁、新對話、受影響的產品及目前方案，記下各自提示。[復權後的自查表](docs/incident.md#check-restored) |
-| 多個功能同時出錯，畫面沒有帳號處分通知 | 查看使用的產品及相同時段有無公告。[Claude 狀態頁](https://status.claude.com/) |
-| 收到身分驗證、警告、帳號停用或組織暫停通知 | 按通知類型處理，見[第八式](docs/lessons/lesson-08.md#references)。[事件紀錄與申訴範本](docs/incident.md) |
+| 只有一个问题被拒答，仍能打开其他对话 | 核对使用政策与请求内容，见[第三式](docs/lessons/lesson-03.md#references)。 |
+| 消息有额度重置时间，或提示这段对话太长 | 打开「设置 → 用量」，或把工作摘要带到新对话，见[第七式](docs/lessons/lesson-07.md#references)。 |
+| 新设备收不到登录信、链接打不开 | 检查原邮箱、垃圾邮件与服务状态，见[第五式](docs/lessons/lesson-05.md#references)。 |
+| 同一时间手机能开 Claude，公司电脑或远程主机却连不上 | 在出问题的设备上核对出口与 DNS，见[第四式的工具对照表](docs/lessons/lesson-04.md#network-tools)。 |
+| 卡片遭拒、续订失败或账号变回免费版 | 确认原购买渠道、账单与银行验证，见[第六式](docs/lessons/lesson-06.md#references)。 |
+| 收到账号恢复通知后仍不能聊天，或只有 Claude Code 无法使用 | 分别确认网页、新对话、受影响的产品及目前方案，记下各自提示。[恢复使用权限后的自查表](docs/incident.md#check-restored) |
+| 多个功能同时出错，画面没有账号处分通知 | 查看使用的产品及相同时段有无公告。[Claude 状态页](https://status.claude.com/) |
+| 收到身份验证、警告、账号停用或组织暂停通知 | 按通知类型处理，见[第八式](docs/lessons/lesson-08.md#references)。[事件记录与申诉范本](docs/incident.md) |
 
-## 查證與勘誤
+## 查证与勘误
 
-想追查某條建議的來歷，或提供有新文件支持的更正，可查看[教材對照與來源紀錄](docs/evidence.md)。若是個人帳務或停權，請使用[官方支援](https://support.claude.com/en/articles/9015913-how-to-get-support)。
+想追查某条建议的来历，或提供有新文档支持的更正，可查看[教材对照与来源记录](docs/evidence.md)。若是个人账务或账号停用，请使用[官方支持](https://support.claude.com/en/articles/9015913-how-to-get-support)。
 
-## 授權
+## 授权
 
-本指南、每日專欄、查證整理、自查表與課程文字稿的原創文字採用 **CC BY 4.0**。分享或改作時，請標示作品名稱與作者 mrclaudecc，附上原始頁面及授權連結，並註明是否改過。外部引用與第三方商標的權利由各自的權利人保有。[授權全文](LICENSE) · [繁體中文授權摘要](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)
+本指南、每日专栏、查证整理、自查表与课程讲稿的原创文字采用 **CC BY 4.0**。分享或改作时，请标示作品名称与作者 mrclaudecc，附上原始页面及授权链接，并注明是否改过。外部引用与第三方商标的权利由各自的权利人保有。[许可协议（简体中文）](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans) · [许可协议摘要](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) · [仓库许可证](LICENSE)
