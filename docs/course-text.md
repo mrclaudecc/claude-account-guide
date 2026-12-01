@@ -54,6 +54,8 @@
 
 从笔记本连远程主机时，检测在哪台机器打开，就记录哪台机器。如果网页正常、只有 Claude Code 出错，再单独留下终端的提示。工具表按故障列出了水獭及七个测试站。不同站点对同一个「80 分」甚至有相反的解释，不能拿它代替账号处分通知。[按症状选检测工具](../README.md#form-04) · [评分和定位的判读依据](evidence.md#network-readings)
 
+**作者亲测｜余温的一次网络检查。** 余温说，他曾看到普通网页查询和 WebRTC 检测显示不同的公网地址。这条记录提醒我们，两个栏位回答的是不同的问题。排查连接时，先写下是哪个客户端出错、哪一项检测有差异。至于 Claude 的使用资格，官方按操作者的实际所在地及适用的组织条件判断。时区和检测到的出口只描述当时的设备或网络。[余温原文](https://x.com/gkxspace/status/2101993381303820704) · [官方支持地区政策](https://www.anthropic.com/legal/supported-regions)
+
 <a name="course-05"></a>
 
 ## 第五招・定身术｜登录记录里的陌生城市
@@ -64,6 +66,8 @@
 
 在新电脑请求了登录邮件，却用手机打开收件箱？依邮件提示把验证码输回正在登录的电脑。如果只有 VS Code 扩展反复掉登录，可核对扩展版本。Claude Code v2.1.333 的发布说明就记有一项慢速连接下的登录续期修复。[登录步骤](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) · [v2.1.333 发布说明](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
 
+**作者判断｜固定线路和时区。** 余温倾向使用由自己管理的网络，把共享出口、时区等视为可能影响停权的因素。文章汇集了他自己的经历和其他作者的做法，缺少可以分辨各项因素的对照，也没有公开的个案处分依据。查看陌生活动时，可先比对设备、浏览器与最后活动时间。Claude 的登录位置是按 IP 估算的，换网络后看到不同城市，先查这几项再判断是否需要结束会话。[原文与条文对照](evidence.md#yuwen-x) · [会话管理](https://support.claude.com/en/articles/13124001-managing-your-active-sessions)
+
 <a name="course-06"></a>
 
 ## 第六招・三花聚顶｜刷了卡，账号怎么还是 Free？
@@ -73,6 +77,8 @@
 讲义把邮箱、手机和付款放在一章，实际要逐项核对。邮箱关系到日后能否收到登录信。新账号的手机号码须来自支持地区并能接收短信；官方列明 VoIP、应用生成的号码、Google Voice 和固定电话不适用。网页刷卡被拒时，要看发卡国与账单地址所在国是否相同且受支持、地址是否与银行记录相符，以及是否完成银行要求的验证。[手机验证](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失败排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined)
 
 如果收到扣款却没看到方案，先保留收据及账号画面，再找原购买渠道，避免在事实尚不清楚时重复付款。iOS 退款由 Apple 审核，Android 上的 Google Play 订阅可联系 Claude Support 查询退款资格。想停止以后续费，还要确认原订阅的取消状态。一张收据、一次退款、一个当前方案，三件事分开记。[退款说明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) · [按收据找入口](incident.md#refund-channels)
+
+**作者经验｜信箱、号码和付款要逐项核对。** 余温说他曾用 Gmail 注册，也提到自己用过的美国门号和发卡服务。官方登录页同时提供 Google 登录和电子邮件登录，电话验证要求的是支持地区可收短信的合格号码。网页付款请填银行留存的真实账单地址，并核对发卡国与账单国家是否一致且受支持。若收据来自 Apple 或 Google Play，请查该商店的付款记录。作者用过的信箱、号码或卡片并未证明其他人的注册条件、扣款结果或处分原因。[登录选项](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) · [手机验证](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [个人条款](https://www.anthropic.com/legal/consumer-terms) · [刷卡失败排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [原文与条文对照](evidence.md#yuwen-x)
 
 <a name="course-07"></a>
 

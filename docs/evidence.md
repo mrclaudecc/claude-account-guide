@@ -1,6 +1,6 @@
 # 教材對照與來源紀錄
 
-查核窗口截至 2026-12-01 24:00（台北時間）。[返回十一式](../README.md)
+上期查核窗口截至 2026-12-01 24:00（台北時間）。余温原文與第四至第六式的條文於 2026-12-02 補查。[返回十一式](../README.md)
 
 這份對照從原課程的四份 PDF 追溯每一招的出處。讀者可以先查頁碼看原作者怎麼說，再沿右欄連結查政策、產品機制與事件紀錄。[課程文字稿](course-text.md)
 
@@ -36,6 +36,18 @@
 | [Claude Code GitHub 回報 #80918](https://github.com/anthropics/claude-code/issues/80918) | 發文者表示帳號收到復權通知後仍無法登入。 | 單一當事人回報。適合提醒讀者保存通知時間與實際結果，原始停權成因仍未知。 |
 | [MaxMind 對定位誤差的解釋](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) | 資料供應商說明行動網路、資料來源與代理出口會影響地理定位。 | 用來解釋 IP 查詢的侷限。Anthropic 實際採用哪家資料以及如何判斷個案仍未知。 |
 | [Anthropic 透明度報告](https://www.anthropic.com/transparency/system-trust-reporting) | 報告列出 2026 上半年的停權、申訴與撤銷件數。 | 引用時必須附統計期間。這些總數不足以還原單一事件、推算誤封率或預測某人的申訴結果。 |
+
+<a name="yuwen-x"></a>
+
+## 余温的 X 長文與第四至第六式查核
+
+余温（@gkxspace）的長文由 X 顯示發表於 **2026-09-21**，作者在正文標記上次更新為 **2026-11-10**。本次於 2026-12-02 查閱 X 原文。作者回顧數次遭停權後調整設備、網路與帳務的經過，也收錄其他作者的建議及部分含推薦參數的產品連結。[余温 X 原文](https://x.com/gkxspace/status/2101993381303820704)
+
+| 對應章節 | 作者看到了什麼，或如何解釋 | 官方條文與讀者可核對的事 |
+| --- | --- | --- |
+| [第四式 · 網頁與 WebRTC 的讀數](course-text.md#course-04) | **個人測試。** 作者說同一次排查中，網頁出口查詢和 WebRTC 顯示不同的公開 IP。這只記錄了該次測試。 | 出口 IP、DNS 和 WebRTC 各自反映不同的連線環節。服務地區政策看操作者的實際所在地，並涵蓋適用的組織條件；時區設定或遠端主機的出口無法證明個人所在地。政策頁標示 2026-11-12 生效。[WebRTC 技術說明](https://www.rfc-editor.org/rfc/rfc8828.html#section-3) · [支援地區政策](https://www.anthropic.com/legal/supported-regions) |
+| [第五式 · 線路、裝置與登入](course-text.md#course-05) | **作者偏好與推測。** 他偏好自管線路，把共享出口、時區和裝置等視作可能的停權因素。文章沒有提供平台的個案原因或對照測試。 | Claude 可使用同一信箱跨裝置登入。會話頁的位置以 IP 估計，可用裝置、瀏覽器與最近活動時間辨認工作階段。查到的官方文件未把固定或住宅 IP、特定時區或清理本機資料列為恢復帳號的條件。收到停用通知時，從原帳號查看申訴選項。[跨裝置登入](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) · [查看登入工作階段](https://support.claude.com/en/articles/13124001-managing-your-active-sessions) · [官方申訴流程](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
+| [第六式 · 信箱、門號與付款](course-text.md#course-06) | **作者的做法。** 作者說他曾用 Gmail 註冊，並談到個人偏好的門號與卡片。對其他信箱或卡片能否使用的推測，沒有逐一核實。 | 官方提供 Google 登入及電子郵件登入。新帳號須使用支援地區合格且可收簡訊的號碼。個人條款要求完整、正確的帳單資訊。網頁刷卡時，帳單地址須與銀行留存資料相符，帳單地址所在國與發卡國也須一致且受支援；行動商店支付則依原購買管道。[登入說明](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) · [手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [個人條款](https://www.anthropic.com/legal/consumer-terms) · [付款與拒付](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [訂閱帳務](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) |
 
 <a name="network-readings"></a>
 
