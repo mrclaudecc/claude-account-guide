@@ -69,17 +69,23 @@ Claude 顯示用量已滿，先看用盡的是五小時還是整週額度，以�
 
 向網管或主機商回報時，寫清楚裝置、網路、測試時間與時區、失敗的網域及錯誤原文。例如「09:10 UTC，遠端 Mac 的瀏覽器開不了 Claude，同時手機行動網路可開」。在公開 Issue 貼圖前，遮蔽完整 IPv4／IPv6、內部 DNS 位址與帳號資料。[分數、DNS 與共享 IP 的判讀依據](docs/evidence.md#network-readings)
 
+余温在 X 記錄過一次網頁與 WebRTC 顯示不同公開位址的測試。兩種讀數可用來排查連線。判定能否使用 Claude 時，仍按實際所在地與適用的組織條件查官方地區政策。[作者個案與查核](docs/evidence.md#yuwen-x) · [支援地區政策](https://www.anthropic.com/legal/supported-regions)
+
 <a name="form-05"></a>
 
 ## 第五式・定身術｜換網路、換裝置，先核對登入紀錄
 
 在手機或新電腦上，用原本的電子郵件登入同一個帳號。若在電腦要求登入信、改用手機開啟，依信中的流程把驗證碼輸回原本的電腦。若「設定 → 帳號」列出陌生裝置，可終止該工作階段。地點是按 IP 估算的，行動網路與公司網路可能顯示別的城市。查到的官方指引支援跨裝置登入，沒有把購買固定 IP 或住宅線路列為必要條件。[登入與跨裝置說明](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account) · [查看登入裝置](https://support.claude.com/en/articles/13124001-managing-your-active-sessions) · [MaxMind 對定位誤差的說明](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy)
 
+余温偏好自己管理線路，並推測共享 IP 或時區可能影響停權。這是由個人與社群經驗提出的判斷。看到不熟悉的登入城市，先用裝置、瀏覽器與最近活動時間辨認該工作階段。[作者個案與查核](docs/evidence.md#yuwen-x)
+
 <a name="form-06"></a>
 
 ## 第六式・三花聚頂｜逐項核對信箱、電話與付款
 
 信箱要能持續收信。新建帳號需使用支援地區、能收簡訊的電話號碼完成驗證。官方列明 VoIP、Google Voice 與市話皆不適用。若刷卡失敗，確認帳單地址與銀行留存資料相符，且帳單地址所在國與發卡國一致並受支援，再看是否已完成銀行要求的 3D Secure 驗證。若從手機商店訂閱，從原商店查看付款狀態。需要退款時，iOS 訂單由 Apple 審核，Google Play 訂閱可聯絡 Claude 支援查詢資格。[各管道的退款入口](docs/incident.md#refund-channels) [手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [訂閱帳務說明](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
+
+余温所用的 Gmail、美國門號與付款服務，是他的個人選擇。官方提供 Google 登入及電子郵件登入；新帳號驗證適用能收簡訊的支援地區合格門號。付款請填銀行留存的實際帳單地址，並按網頁或原商店查帳務。[作者個案與查核](docs/evidence.md#yuwen-x) · [官方登入方式](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
 <a name="form-07"></a>
 
