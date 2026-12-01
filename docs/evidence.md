@@ -38,7 +38,7 @@
 2026-12-01 核對七個工具的公開頁面與說明。這裡記錄各站能回答的問題，未採集讀者裝置的 IP 或測值。[返回第四式工具對照表](../README.md#form-04)
 
 - **兩站都給 80 分，意義可能相反。** Net.Coffee 的高分代表站方給予較高信任，Scamalytics 的高分代表它估計詐欺風險較高。後者可能參考相關網段的紀錄。共用公開 IPv4 的訂戶也可能有多位，僅憑這個位址無法辨認是哪位訂戶做過哪件事。[Net.Coffee](https://ip.net.coffee/claude/) · [Scamalytics 計分方式](https://www.scamalytics.com/products/) · [RFC 6269 第 12 節](https://www.rfc-editor.org/rfc/rfc6269.html#section-12)
-- **網頁顯示台北，DNS 顯示另一座城市。** IP 定位是對網路位址的估算。網站收到網頁請求時看到連線出口，DNSLeakTest 另行發出查詢，用來辨認處理該查詢的解析器。兩個欄位可以對應不同網路。要判斷有沒有偏離預期，先確認該裝置原本應使用的 DNS 服務。[IPinfo 定位說明](https://support.ipinfo.io/hc/en-us/articles/30792505100050-What-is-IP-Geolocation) · [DNSLeakTest 測試原理](https://dnsleaktest.com/what-is-the-difference.html)
+- **網頁出口與 DNS 解析器顯示不同城市。** IP 定位是對網路位址的估算。網站收到網頁請求時看到連線出口，DNSLeakTest 另行發出查詢，用來辨認處理該查詢的解析器。兩個欄位可以對應不同網路。要判斷有沒有偏離預期，先確認該裝置原本應使用的 DNS 服務。[IPinfo 定位說明](https://support.ipinfo.io/hc/en-us/articles/30792505100050-What-is-IP-Geolocation) · [DNSLeakTest 測試原理](https://dnsleaktest.com/what-is-the-difference.html)
 - **同一個畫面可能列出多種位址。** IPLeak 分列網頁連線和 WebRTC 可見的位址，CleanIP 也標示哪些欄位來自直接觀測、哪些屬於推測。若用 IPFinal 的 Claude 專頁，結果對應當次連到的測試節點。核對帳號使用地區時，仍應查 Anthropic 公布的適用條件。[IPLeak](https://ipleak.net/) · [WebRTC 位址說明](https://www.rfc-editor.org/rfc/rfc8828.html#section-3) · [CleanIP](https://cleanip.io/who-am-i) · [IPFinal Claude 專頁](https://ipfinal.com/claude/) · [官方支援地區](https://www.anthropic.com/legal/supported-regions)
 
 ## 附件保留了哪些內容
