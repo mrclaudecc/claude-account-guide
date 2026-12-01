@@ -84,6 +84,8 @@
 
 **写程序的读者还会遇到 429。** 短时请求过快时，读错误正文，有 `retry-after` 就至少等指定的秒数。若 Messages API 明确回报 `enforced_spend_limit_reached`，说明组织达到了用量层级的月度支出上限，这个回报不带上述标头。此时看消息里的恢复日期，或让管理员核对层级。Claude Code Gateway 的用户支出上限另有近似细码，查的时候要把产品名写全。[API 限额文件](https://platform.claude.com/docs/en/api/rate-limits) · [429 对照表](incident.md#api-429)
 
+用完方案内额度之后，如果你主动启用了使用点数，后续请求可能开始按量计费。买点数前看一眼「设置 → 用量」。按个人用量点数条款，一般情况下，2026 年 12 月 7 日起购买的点数（包括自动充值）自购买日起十二个月到期，此前购买的点数一般没有到期日。日本居民自 2026 年 9 月 10 日起购买的点数期限为六个月；加拿大和台湾居民购买的点数没有到期日。促销点数另看发放条件。这里说的是另外买的点数，订阅包含的五小时和每周额度仍按各自周期重设。[个人点数条款](https://www.anthropic.com/legal/consumer-credit-terms) · [点数设置与到期日](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
+
 <a name="course-08"></a>
 
 ## 第八招・过关斩将｜验证、警告和申诉，各有入口
