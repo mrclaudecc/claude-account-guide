@@ -44,4 +44,6 @@
 
 个人账号由本人使用，注册数据应正确且保持更新。两位同事若都需要长期使用，Team 可以各配一个具名席位。遇到模型拒答，先检查这项请求是否符合使用政策；若收到正式警告，依通知查看相关行为。官方说明枚举多次违反使用政策、从不支持地区创建账号及违反条款等原因，没有承诺每人先收到固定次数的警告。[个人条款](https://www.anthropic.com/legal/consumer-terms) · [使用政策](https://www.anthropic.com/legal/aup) · [Team 席位](https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans) · [官方处分说明](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)
 
+给应用添加加密属于官方列举的正常用途。12 月 8 日生效的使用政策禁止用 Claude 开发或改进破解现实系统中广泛使用的密码技术的方法。遇到误拦，可在 Claude Code 用 `/feedback` 反馈。[官方变更说明](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+
 [上一式・看破](lesson-02.md) · [课程首页](../../README.md#lessons) · [下一式・闭气功](lesson-04.md)

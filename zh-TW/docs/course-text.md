@@ -48,6 +48,8 @@
 
 至於常聽到的「三次警告才停用」，已核對的官方說明沒有這個次數承諾。課上畫的警告、限流、暫停、終止，也不能當成每個帳號都會經歷的順序。兩位同事需要長期使用時，可為每人配置自己的 Team 席位，日後遇到組織或個人通知，才找得到對應的管理員或帳號持有人。[Team 席位說明](https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans)
 
+替應用程式加入加密，是官方列舉的正常用途。12 月 8 日生效的使用政策禁止用 Claude 開發或改進破解實際系統中廣泛使用的密碼技術的方法。若遇誤判，可在 Claude Code 用 `/feedback` 回報。[官方變更說明](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+
 <a name="course-04"></a>
 
 ## 第四招・閉氣功｜手機能開、電腦打不開，從哪裡查？
