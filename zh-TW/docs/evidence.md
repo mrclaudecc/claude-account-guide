@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 01 金鐘罩 · 租支援地區的電腦，能否取得使用資格？ | 2–3／2／1 | 保留註冊前核對服務地區與帳號持有人的提醒。依政策核對實際使用地點、組織條件。遠端主機的地址只能證明主機所在位置。[地區政策](https://www.anthropic.com/legal/supported-regions) |
 | 02 看破 · 「上千萬」是多長期間的數字？ | 3–4／2／7 | 講師把不同時期的社群消息整理成四段。官方透明度報告提供半年度總數。讀數時須保存期間、計數單位與分母；同一時期的申訴及撤銷總量，無法用來計算特定讀者獲復權的機率。[透明度報告](https://www.anthropic.com/transparency/system-trust-reporting) |
-| 03 讀心術 · 政策是否承諾三次警告？ | 4–6／2–3／7 | 沿用查原文、生效日期及適用對象的方法。官方頁列舉可能的停權原因和申訴途徑；其中沒有保證先警告幾次，也沒有承諾依「警告、限流、暫停、終止」逐級處理。[處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) |
+| 03 讀心術 · 政策是否承諾三次警告？ | 4–6／2–3／7 | 沿用查原文、生效日期及適用對象的方法。官方頁列舉可能的停權原因和申訴途徑；其中沒有保證先警告幾次，也沒有承諾依「警告、限流、暫停、終止」逐級處理。[處分與申訴](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals) · [官方變更說明](https://claude.com/changelog/cyber-safeguards-cryptanalysis) |
 | 04 閉氣功 · DNS、WebRTC 和瀏覽器設定各能解釋什麼？ | 6–7／3／2 | 保留網路、瀏覽器、用戶端的排查順序。出口 IP、代查網域的 DNS 解析器、裝置時區描述不同環節。工具分數只反映該次檢測及其算法。[水獺工具說明](https://shuita.xyz/check) · [七個工具](lessons/lesson-04.md#network-tools) · [判讀依據](#network-readings) |
 | 05 定身術 · 換網路後，舊的「住宅」標籤或評分還適用嗎？ | 7–8／3／3 | 原課程測過單一台灣線路；可留存日期、網路類型與測量結果供排錯。供應商使用不同資料和刻度，原課程所提分數區間欠缺 Anthropic 將其用作登入門檻的證據。[MaxMind 定位精度](https://support.maxmind.com/knowledge-base/articles/maxmind-geolocation-accuracy) · [工具量表](#network-readings) |
 | 06 三花聚頂 · 收不到簡訊、刷卡失敗及申請退款，應找誰？ | 8–10／3–4／3–4 | 保留可持續使用的信箱和手機。電話類型、帳單地址、發卡國由各服務規則決定，拒付原因應依付款通知和銀行紀錄核對。原教材提到的單一卡商與價格僅反映當時經驗。退款按實際購買管道分流。[手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [購買與退款](incident.md#refund-channels) |
