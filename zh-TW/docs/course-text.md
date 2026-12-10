@@ -90,7 +90,7 @@
 
 ## 第七招・別走火入魔｜先看哪一個計數器到了頂
 
-假設上午九點發出這輪第一條訊息，午飯前就看到了用量提醒。付費聊天方案的五小時用量從本輪第一條訊息起算，到下午兩點整輪重置。周用量有另一個屬於你的固定重設時間。如果周額度也用盡，下午兩點恢復的只是其中一欄。到「設定 → 用量」讀這兩個時間，比照搬別人一天能聊多少條更有用。[用量與對話長度](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work)
+假設上午九點發出這輪第一條訊息，午飯前就看到了用量提醒。對於設有五小時上限的方案，這一欄用量從本輪第一條訊息起算，到下午兩點整輪重置。周用量有另一個屬於你的固定重設時間。如果周額度也用盡，下午兩點恢復的只是其中一欄。到「設定 → 用量」讀這兩個時間，比照搬別人一天能聊多少條更有用。[用量與對話長度](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) 已通過 Ultra 帳號驗證的用戶沒有五小時上限。尚未通過驗證時有臨時限制，週額度仍依方案計算。 [Ultra 方案說明](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)
 
 還有一種情況：一段長對話放不下新的材料，其他對話仍可用。把已經確認的事實、待做事項和必要附件帶到新對話，就能繼續工作。接第三方工具時，核對它實際使用的授權和計費方式。個人訂閱、使用點數和開發者 API 各有自己的賬本，更不要把登入憑證分給其他人使用。[用量說明](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [第三方工具與登入授權](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
