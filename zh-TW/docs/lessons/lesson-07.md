@@ -44,6 +44,8 @@
 
 ## 查證與延伸閱讀
 
+已通過 Ultra 帳號驗證的用戶沒有五小時上限。尚未通過驗證時有臨時限制，週額度仍依方案計算。 [Ultra 方案說明](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)
+
 使用 Claude 網頁或 App 時，看到重設時間就到「設定 → 用量」核對；只有一串對話過長時，整理已知條件與進度，帶到新對話繼續。開發者收到 API 的 HTTP 429，先讀錯誤正文。短時限流若附 `retry-after`，至少等待指定秒數；組織達到用量層級的月度支出上限，同樣可能收到 429，此時應查消息裡的恢復日期及組織限額。[429 判讀表](../incident.md#api-429) 接第三方工具時，先確認它使用的授權及計費途徑。官方列出 Console API 金鑰、支援的雲端及連結計費等方式，部分開啟用量點數的訂戶也可能獲准使用特定工具。不要把個人登入憑證交給他人代接。[用量與長度限制](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) · [API 限流](https://platform.claude.com/docs/en/api/rate-limits) · [訂閱與第三方工具](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
 如果已啟用使用點數，方案內額度用盡後可能轉為按量計費。購買或自動加值前，可核對點數到期日與居住地適用條件。[第七章的點數說明](../course-text.md#course-07)
