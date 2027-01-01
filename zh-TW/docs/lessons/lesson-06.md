@@ -40,6 +40,8 @@
 
 ## 查證與延伸閱讀
 
+這次跨年 iOS 購買故障中，官方請已扣款但仍看不到方案的讀者重新開啟 Claude，選 **Settings → Billing → Restore purchases**。若第一次未成功，等幾分鐘再試，避免重複購買。[官方事件說明](https://status.claude.com/incidents/69zc2j27fhhf)
+
 信箱要能持續收信。新建帳號需使用支援地區、能收簡訊的電話號碼完成驗證。官方列明 VoIP、Google Voice 與市話皆不適用。若刷卡失敗，確認帳單地址與銀行留存資料相符，且帳單地址所在國與發卡國一致並受支援，再看是否已完成銀行要求的 3D Secure 驗證。若從手機商店訂閱，從原商店查看付款狀態。需要退款時，iOS 訂單由 Apple 審核，Google Play 訂閱可聯絡 Claude 支援查詢資格。[各管道的退款入口](../incident.md#refund-channels) [手機驗證](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失敗排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined) · [訂閱帳務說明](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
 
 余温所用的 Gmail、美國門號與付款服務，是他的個人選擇。官方提供 Google 登入及電子郵件登入；新帳號驗證適用能收簡訊的支援地區合格門號。付款請填銀行留存的實際帳單地址，並按網頁或原商店查帳務。[作者個案與查核](../evidence.md#yuwen-x) · [官方登入方式](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
