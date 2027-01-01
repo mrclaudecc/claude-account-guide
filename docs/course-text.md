@@ -80,6 +80,8 @@
 
 一张收据可以回答「哪家商店处理了这笔交易」，但未必写得出你此刻登录的是哪个 Claude 账号。先看收据来自网页、Apple 还是 Google Play，再用原来的登录方式打开 Claude，核对方案和订阅状态。如果经由 Apple 隐藏了邮箱，也要认准最初使用的登录方式。[订阅与账单](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs) · [登录说明](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
 
+这次跨年 iOS 购买故障中，官方请已扣款但仍看不到方案的读者重新打开 Claude，选择 **Settings → Billing → Restore purchases**。若第一次未成功，等几分钟再试，避免重复购买。[官方事故说明](https://status.claude.com/incidents/69zc2j27fhhf)
+
 讲义把邮箱、手机和付款放在一章，实际要逐项核对。邮箱关系到日后能否收到登录信。新账号的手机号码须来自支持地区并能接收短信；官方列明 VoIP、应用生成的号码、Google Voice 和固定电话不适用。网页刷卡被拒时，要看发卡国与账单地址所在国是否相同且受支持、地址是否与银行记录相符，以及是否完成银行要求的验证。[手机验证](https://support.claude.com/en/articles/8287232-verify-your-phone-number) · [刷卡失败排查](https://support.claude.com/en/articles/9402418-why-was-my-card-declined)
 
 如果收到扣款却没看到方案，先保留收据及账号画面，再找原购买渠道，避免在事实尚不清楚时重复付款。iOS 退款由 Apple 审核，Android 上的 Google Play 订阅可联系 Claude Support 查询退款资格。想停止以后续费，还要确认原订阅的取消状态。一张收据、一次退款、一个当前方案，三件事分开记。[退款说明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) · [按收据找入口](incident.md#refund-channels)

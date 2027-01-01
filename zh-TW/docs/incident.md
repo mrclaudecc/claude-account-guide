@@ -28,6 +28,8 @@
 
 先打開最近一張收據，確認付款由誰經手。改用另一台手機或登入網頁，不會改變原訂單的退款管道。
 
+這次跨年 iOS 購買故障中，官方請已扣款但仍看不到方案的讀者重新開啟 Claude，選 **Settings → Billing → Restore purchases**。若第一次未成功，等幾分鐘再試，避免重複購買。[官方事件說明](https://status.claude.com/incidents/69zc2j27fhhf)
+
 | 收據來源 | 退款申請與查核方式 |
 | --- | --- |
 | Claude 網頁 | 以付款帳號登入，從帳號選單開啟 **Get help**，選 **Send us a message → Claude Refund Request**。依提示查退款資格及後續處理。[Claude 退款說明](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan) |
